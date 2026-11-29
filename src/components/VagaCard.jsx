@@ -6,7 +6,8 @@
     cargo,
     salario,
     modelo,
-    tempo,}
+    tempo,
+    localizacao}
    ) {
         return (
    
@@ -20,7 +21,7 @@
 
                     <div className="card__informacoes">
                         <span className="salaro">{salario}</span>
-                        <span>{modelo} · {tempo}</span>
+                        <span>{modelo} · {tempo} · {localizacao}</span>
                         </div>
                     </div>
                     <div className="card__actions">
