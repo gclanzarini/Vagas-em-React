@@ -14,21 +14,23 @@ function DetalhesVaga() {
 
     const { id } = useParams();
     const vaga = vagalist.find(item => item.id === Number(id));
-    if (!vaga) {
-    return <h1>Vaga não encontrada!</h1>;
-}
 
+    if (!vaga) {
+        return <h1>Vaga não encontrada!</h1>;
+    }
 
     return(
         <div className="Detalhes_vaga">
             <div className="Detalhes_vaga_voltar">
-                <Link to ={`/Home`}> Voltar para vagas </Link>
+                <Link to="/home">Voltar para vagas</Link>
             </div>
+
             <div className="Detalhes_vaga_main">
                 <div>
                     <h2>Detalhes da Vaga</h2>
                     <h2>{vaga.cargo}</h2>
                 </div>
+
                 <div>
                     <button
                         className="Detalhes_vaga_btn"
@@ -46,33 +48,51 @@ function DetalhesVaga() {
                     </button>
                 </div>
             </div>
+
             <div className="Detalhes_vaga_informacoes">
                 <div className="card__avatar">
                     <p>{vaga.empresa.charAt(0)}</p>
                 </div>
+
                 <h2>{vaga.empresa}</h2>
             </div>
             
             <div className="Detalhes_vaga_informacoes">
                 <div className="Detalhes_vagas_icon">
-                    <img src={maleta} alt="icone de maleta" className="Detalhes_vagas_icones"/>
+                    <img
+                        src={maleta}
+                        alt="icone de maleta"
+                        className="Detalhes_vagas_icones"
+                    />
                     <p>{vaga.area}</p>
                 </div>
+
                 <p>|</p>
+
                 <div className="Detalhes_vagas_icon">
-                    <img src={relogio} alt="icone de relogio" className="Detalhes_vagas_icones"/>
+                    <img
+                        src={relogio}
+                        alt="icone de relogio"
+                        className="Detalhes_vagas_icones"
+                    />
                     <p>{vaga.modelo}</p>
                 </div>
+
                 <p>|</p>
+
                 <div className="Detalhes_vagas_icon">
-                    <img src={sifrao} alt="icone de sifrao" className="Detalhes_vagas_icones"/>
+                    <img
+                        src={sifrao}
+                        alt="icone de sifrao"
+                        className="Detalhes_vagas_icones"
+                    />
                     <p>{vaga.salario}</p>
                 </div>
             </div>
+
             <div className="Detalhes_vaga_sobre">
-                <h2>
-                    Sobre a vaga
-                </h2>
+                <h2>Sobre a vaga</h2>
+
                 <p>
                     {vaga.sobre}
                 </p>

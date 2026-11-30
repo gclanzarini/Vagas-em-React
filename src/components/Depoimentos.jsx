@@ -35,23 +35,23 @@ function Depoimentos() {
                     <span className="depoimento__aspas">“</span>
 
                     <p>
-                        Encontrei minha vaga atual scrollando num sábado.
-                        Aplicação em dois cliques e pronto.
+                        O OpenBoard facilitou muito minha busca por oportunidades.
+                        Encontrei uma vaga que combinava exatamente com o meu perfil.
                     </p>
                 </div>
 
                 <div className="depoimento__autor">
                     <div className="depoimento__avatar">
-                        L
+                        A
                     </div>
 
                     <div>
                         <span className="depoimento__nome">
-                            Lucas Vergara
+                            Ana Carolina
                         </span>
 
                         <span className="depoimento__cargo">
-                            Software Engineer · SATC
+                            Product Designer · InovaTech
                         </span>
                     </div>
                 </div>
@@ -63,23 +63,23 @@ function Depoimentos() {
                     <span className="depoimento__aspas">“</span>
 
                     <p>
-                        Encontrei minha vaga atual scrollando num sábado.
-                        Aplicação em dois cliques e pronto.
+                        Em poucos minutos consegui encontrar uma vaga alinhada
+                        com o que eu procurava. O processo foi simples e direto.
                     </p>
                 </div>
 
                 <div className="depoimento__autor">
                     <div className="depoimento__avatar">
-                        L
+                        M
                     </div>
 
                     <div>
                         <span className="depoimento__nome">
-                            Lucas Vergara
+                            Marcos Henrique
                         </span>
 
                         <span className="depoimento__cargo">
-                            Software Engineer · SATC
+                            Desenvolvedor Full Stack · Tech Solutions
                         </span>
                     </div>
                 </div>
