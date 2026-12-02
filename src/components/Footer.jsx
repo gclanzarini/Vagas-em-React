@@ -1,9 +1,11 @@
+import { Link } from "react-router";
+
 function Footer() {
     return (
         <footer>
             <p>OpenBoard 2026 todos os direitos reservados</p>
             <nav>
-                <a href="">Entrar</a>
+                <Link to="/">Entrar</Link>
                 <a href="">Publicar Vaga</a>
                 <a href="">Sobre</a>
                 <a href="">Privacidade</a>
